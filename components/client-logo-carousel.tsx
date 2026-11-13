@@ -2,7 +2,7 @@
 
 import { memo, useEffect, useRef, useState } from "react";
 
-const CLIENT_LOGOS = Array.from({ length: 36 }, (_, index) => {
+const CLIENT_LOGOS = Array.from({ length: 37 }, (_, index) => {
   const clientNumber = index + 1;
   const filename =
     clientNumber <= 25
