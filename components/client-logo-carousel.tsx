@@ -2,14 +2,16 @@
 
 import { memo, useEffect, useRef, useState } from "react";
 
-const CLIENT_LOGOS = Array.from({ length: 37 }, (_, index) => {
+const CLIENT_LOGOS = Array.from({ length: 38 }, (_, index) => {
   const clientNumber = index + 1;
   const filename =
     clientNumber <= 25
       ? `client-${clientNumber}.webp`
       : clientNumber <= 29
         ? `cllient-${clientNumber}.webp`
-        : `cllient-${clientNumber}.png`;
+        : clientNumber <= 37
+          ? `cllient-${clientNumber}.png`
+          : `client-${clientNumber}.png`;
 
   return `/${filename}`;
 });
