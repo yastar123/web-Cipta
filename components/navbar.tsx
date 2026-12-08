@@ -2,13 +2,13 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { ArrowUpRight, X, Menu } from "lucide-react"
 
 const navLinks = [
   { label: "Layanan", href: "#layanan" },
   { label: "Portfolio", href: "#portfolio" },
   { label: "Proses", href: "#proses" },
-  { label: "Testimonial", href: "#testimonial" },
   { label: "Kontak", href: "#kontak" },
 ]
 
@@ -68,17 +68,14 @@ export function Navbar() {
               className="group flex items-center gap-2.5 relative z-10 flex-shrink-0"
               onClick={() => setIsOpen(false)}
             >
-              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-primary via-cyan-500 to-emerald-500 shadow-lg shadow-primary/30 group-hover:shadow-primary/60 transition-all duration-300 group-hover:scale-110">
-                <span className="text-xs font-black text-primary-foreground">W</span>
-              </div>
-              <div>
-                <span className="text-sm font-black text-foreground tracking-tight">
-                  web<span className="bg-gradient-to-r from-primary to-emerald-400 bg-clip-text text-transparent">Cipta</span>
-                </span>
-                <div className="text-[8px] text-muted-foreground/35 uppercase tracking-[0.22em] leading-none mt-0.5">
-                  Digital Agency
-                </div>
-              </div>
+              <Image
+                src="/Logo WebCipta Agensi Digital.png"
+                alt="WebCipta Digital Agency"
+                width={1536}
+                height={864}
+                priority
+                className="h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+              />
             </Link>
 
             {/* Desktop nav — centered */}

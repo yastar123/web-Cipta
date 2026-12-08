@@ -1,10 +1,11 @@
 import type { Metadata } from "next"
 import { PortfolioClient } from "./portfolio-client"
+import { projectsWithImagesCount } from "@/lib/portfolio-data"
 
 export const metadata: Metadata = {
-  title: "Portfolio Jasa Pembuatan Website & Aplikasi — 150+ Proyek",
+  title: `Portfolio Jasa Pembuatan Website & Aplikasi — ${projectsWithImagesCount} Proyek`,
   description:
-    "Portfolio lengkap webCipta — 150+ proyek jasa pembuatan website, toko online, aplikasi mobile, dan UI/UX design untuk 50+ klien di seluruh Indonesia. Lihat karya nyata kami!",
+    `Portfolio lengkap webCipta — ${projectsWithImagesCount} proyek jasa pembuatan website, toko online, aplikasi mobile, dan UI/UX design untuk 50+ klien di seluruh Indonesia. Lihat karya nyata kami!`,
   keywords: [
     "portfolio jasa pembuatan website",
     "contoh website buatan webcipta",
@@ -13,8 +14,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://www.webcipta.my.id/portfolio" },
   openGraph: {
-    title: "Portfolio Jasa Pembuatan Website & Aplikasi | webCipta — 150+ Proyek",
-    description: "150+ proyek website, toko online, aplikasi mobile & UI/UX dari webCipta. Lihat portfolio lengkap kami.",
+    title: `Portfolio Jasa Pembuatan Website & Aplikasi | webCipta — ${projectsWithImagesCount} Proyek`,
+    description: `${projectsWithImagesCount} proyek website, toko online, aplikasi mobile & UI/UX dari webCipta. Lihat portfolio lengkap kami.`,
     url: "https://www.webcipta.my.id/portfolio",
     images: [{ url: "https://www.webcipta.my.id/og-image.jpg", width: 1200, height: 630 }],
   },

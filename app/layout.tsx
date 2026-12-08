@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
+import { projectsWithImagesCount } from '@/lib/portfolio-data'
 import './globals.css'
 
 const GA_MEASUREMENT_ID = 'G-MHM34E8Q8V'
@@ -13,7 +14,7 @@ const SITE_URL = 'https://www.webcipta.my.id'
 const SITE_NAME = 'webCipta'
 const TITLE = 'Jasa Pembuatan Website Profesional Lampung | webCipta'
 const DESCRIPTION =
-  'Jasa pembuatan website & aplikasi mobile profesional di Bandar Lampung, melayani seluruh Indonesia. Next.js, React, UI/UX, SEO. 150+ proyek, harga transparan.'
+  `Jasa pembuatan website & aplikasi mobile profesional di Bandar Lampung, melayani seluruh Indonesia. Next.js, React, UI/UX, SEO. ${projectsWithImagesCount} proyek portfolio, harga transparan.`
 const KEYWORDS = [
   // Core service — website
   'jasa pembuatan website',
@@ -81,10 +82,9 @@ export const metadata: Metadata = {
   category: 'technology',
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: '32x32' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/Logo WebCipta Agensi Digital.png', type: 'image/png' },
     ],
-    apple: [{ url: '/icon.svg', type: 'image/svg+xml' }],
+    apple: [{ url: '/Logo WebCipta Agensi Digital.png', type: 'image/png' }],
   },
   verification: {
     google: '5l0MswU8NoIeMXs_vN7IjPTf2eY1s6wq63dT-B5o6lA',
@@ -133,7 +133,7 @@ const jsonLd = {
       name: 'webCipta',
       alternateName: ['webCipta Digital Agency', 'Web Cipta'],
       url: SITE_URL,
-      logo: `${SITE_URL}/icon.svg`,
+      logo: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png`,
       image: `${SITE_URL}/og-image.jpg`,
       description: DESCRIPTION,
       email: 'hello@webcipta.com',
@@ -294,7 +294,7 @@ const jsonLd = {
       name: 'webCipta',
       alternateName: ['webCipta Digital Agency', 'Web Cipta'],
       url: SITE_URL,
-      logo: `${SITE_URL}/icon.svg`,
+      logo: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png`,
       image: `${SITE_URL}/og-image.jpg`,
       email: 'hello@webcipta.com',
       telephone: '+6285366195381',

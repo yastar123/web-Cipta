@@ -33,7 +33,7 @@ export default function ArticleCaraMemilihJasaWebsite() {
     "@type": "Article",
     headline: "7 Cara Memilih Jasa Pembuatan Website Terpercaya (Agar Tidak Tertipu)",
     author: { "@type": "Organization", name: "webCipta", url: SITE_URL },
-    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` } },
+    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png` } },
     datePublished: "2025-06-20",
     dateModified: "2025-07-08",
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/cara-memilih-jasa-pembuatan-website-terpercaya` },

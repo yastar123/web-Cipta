@@ -11,7 +11,11 @@ import {
   TrendingUp,
   Filter,
 } from "lucide-react";
-import { projects, categories } from "@/lib/portfolio-data";
+import {
+  projects,
+  categories,
+  projectsWithImagesCount,
+} from "@/lib/portfolio-data";
 
 export function PortfolioClient() {
   const [active, setActive] = useState("all");
@@ -120,9 +124,9 @@ export function PortfolioClient() {
               </div>
               <div className="flex gap-3 flex-wrap">
                 {[
-                  { value: "150+", label: "Proyek" },
+                  { value: String(projectsWithImagesCount), label: "Proyek" },
                   { value: "50+", label: "Klien" },
-                  { value: "5 Thn", label: "Pengalaman" },
+                  { value: "3 Thn", label: "Pengalaman" },
                 ].map((stat, i) => (
                   <div
                     key={i}

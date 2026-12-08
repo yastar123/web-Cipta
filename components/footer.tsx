@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { Mail, Phone, MapPin, Send, ArrowUp, Facebook } from "lucide-react"
 import { FadeIn } from "./text-reveal"
 import { useState } from "react"
@@ -19,7 +20,6 @@ const footerLinks = {
     { label: "Portfolio", href: "/portfolio" },
     { label: "Blog & Tips", href: "/blog" },
     { label: "Proses Kerja", href: "#proses" },
-    { label: "Testimoni", href: "#testimonial" },
     { label: "FAQ", href: "#faq" },
     { label: "Kontak", href: "#kontak" },
   ],
@@ -51,15 +51,13 @@ export function Footer() {
           {/* Brand */}
           <FadeIn>
             <Link href="/" className="flex items-center gap-2.5 mb-5 group w-fit">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-emerald-500 shadow-lg shadow-primary/20 group-hover:shadow-primary/40 transition-all group-hover:scale-105">
-                <span className="text-sm font-black text-primary-foreground">W</span>
-              </div>
-              <div>
-                <span className="text-base font-bold text-foreground">
-                  web<span className="bg-gradient-to-r from-primary to-emerald-400 bg-clip-text text-transparent">Cipta</span>
-                </span>
-                <div className="text-[9px] font-semibold tracking-[0.2em] uppercase text-muted-foreground/40">Digital Agency</div>
-              </div>
+              <Image
+                src="/Logo WebCipta Agensi Digital.png"
+                alt="WebCipta Digital Agency"
+                width={1536}
+                height={864}
+                className="h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+              />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs mb-6">
               <strong className="text-foreground/70">Jasa pembuatan website profesional</strong> di Bandar Lampung &amp; seluruh Indonesia. Website cepat, SEO-friendly, dan memberikan hasil nyata untuk bisnis Anda.

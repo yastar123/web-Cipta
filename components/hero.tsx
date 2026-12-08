@@ -4,12 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { AnimatedCounter } from "./animated-counter";
 import { ClientLogoCarousel } from "./client-logo-carousel";
+import { projectsWithImagesCount } from "@/lib/portfolio-data";
 
 const stats = [
-  { value: 150, suffix: "+", label: "Proyek" },
+  { value: projectsWithImagesCount, suffix: "", label: "Proyek" },
   { value: 50, suffix: "+", label: "Klien" },
   { value: 98, suffix: "%", label: "Kepuasan" },
-  { value: 5, suffix: "", label: "Tahun" },
+  { value: 3, suffix: "", label: "Tahun" },
 ];
 
 export function Hero() {

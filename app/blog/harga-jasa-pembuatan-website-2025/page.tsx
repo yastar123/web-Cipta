@@ -44,7 +44,7 @@ export default function ArticleHargaWebsite2025() {
     headline: "Harga Jasa Pembuatan Website 2025: Panduan Lengkap untuk Bisnis Indonesia",
     description: "Panduan lengkap harga jasa pembuatan website profesional di Indonesia 2025.",
     author: { "@type": "Organization", name: "webCipta", url: SITE_URL },
-    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` } },
+    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png` } },
     datePublished: "2025-07-01",
     dateModified: "2025-07-08",
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/harga-jasa-pembuatan-website-2025` },

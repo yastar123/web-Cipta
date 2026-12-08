@@ -34,7 +34,7 @@ export default function ArticleBotBisnis() {
     "@type": "Article",
     headline: "Jasa Pembuatan Bot Telegram & WhatsApp untuk Bisnis: Panduan 2025",
     author: { "@type": "Organization", name: "webCipta", url: SITE_URL },
-    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` } },
+    publisher: { "@type": "Organization", name: "webCipta", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png` } },
     datePublished: "2025-06-15",
     dateModified: "2025-07-08",
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/jasa-pembuatan-bot-telegram-whatsapp-untuk-bisnis` },

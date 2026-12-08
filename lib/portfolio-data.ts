@@ -904,6 +904,7 @@ export const projects = [
     metricLabel: "Studio & Digital Solutions",
     featured: true,
     image: "/portofolio-60.png",
+    liveUrl: "https://crevora.co/",
   },
   {
     title: "Jastip Anggun Jaya — Pengiriman ke Papua",
@@ -933,7 +934,7 @@ export const projects = [
     metricLabel: "Platform",
     featured: true,
     image: "/portofolio-62.png",
-    liveUrl: "https://wmtrader.com/",
+    liveUrl: "http://wmtraderxcoin.com/",
   },
   {
     title: "Bot View Reels Facebook",
@@ -1010,3 +1011,7 @@ export const projects = [
     liveUrl: "https://marpice.com.au/",
   },
 ];
+
+export const projectsWithImagesCount = projects.filter((project) =>
+  Boolean(project.image),
+).length;

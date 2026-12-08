@@ -38,7 +38,7 @@ export default function ArticleCompanyProfile() {
       "@type": "Organization",
       name: "webCipta",
       url: SITE_URL,
-      logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.svg` },
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/Logo%20WebCipta%20Agensi%20Digital.png` },
     },
     datePublished: "2025-06-10",
     dateModified: "2025-07-08",
