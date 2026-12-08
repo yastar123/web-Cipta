@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { BrandLogo } from "@/components/brand-logo"
 import { ArrowRight, CheckCircle2, XCircle } from "lucide-react"
 
 const SITE_URL = "https://www.webcipta.my.id"
@@ -66,11 +67,8 @@ export default function ArticleCaraMemilihJasaWebsite() {
       <div className="min-h-screen bg-background text-foreground">
         <nav className="sticky top-0 z-50 bg-background/90 backdrop-blur-xl border-b border-border/20">
           <div className="max-w-3xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-emerald-500 shadow shadow-primary/30">
-                <span className="text-xs font-black text-primary-foreground">W</span>
-              </div>
-              <span className="text-sm font-bold">web<span className="bg-gradient-to-r from-primary to-emerald-400 bg-clip-text text-transparent">Cipta</span></span>
+            <Link href="/" className="flex items-center gap-2 group">
+              <BrandLogo className="h-20 w-auto object-contain transition-transform group-hover:scale-[1.03]" />
             </Link>
             <a href="https://wa.me/6285366195381" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full px-4 h-8 text-xs font-bold bg-gradient-to-r from-primary to-emerald-500 text-primary-foreground hover:opacity-90 transition-opacity">Konsultasi Gratis</a>
           </div>

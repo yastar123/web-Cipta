@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { BrandLogo } from "@/components/brand-logo"
 import { ArrowRight, CheckCircle2, MapPin, Phone, Mail, Star } from "lucide-react"
 
 const SITE_URL = "https://www.webcipta.my.id"
@@ -88,12 +89,7 @@ export default function BandarLampungPage() {
         <nav className="sticky top-0 z-50 bg-background/90 backdrop-blur-xl border-b border-border/20">
           <div className="max-w-5xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2 group">
-              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-emerald-500 shadow shadow-primary/30">
-                <span className="text-xs font-black text-primary-foreground">W</span>
-              </div>
-              <span className="text-sm font-bold">
-                web<span className="bg-gradient-to-r from-primary to-emerald-400 bg-clip-text text-transparent">Cipta</span>
-              </span>
+              <BrandLogo className="h-20 w-auto object-contain transition-transform group-hover:scale-[1.03]" />
             </Link>
             <a
               href="https://wa.me/6285366195381?text=Halo%20webCipta%2C%20saya%20ingin%20konsultasi%20jasa%20pembuatan%20website%20di%20Bandar%20Lampung."

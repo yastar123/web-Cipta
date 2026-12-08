@@ -307,7 +307,7 @@ Durasi yang ditampilkan adalah klaim pemasaran dan perlu disesuaikan dengan ruan
 
 - Nama: webCipta / webCipta Digital Agency.
 - Gaya visual: gelap/kontras tinggi, aksen cyan-hijau, gradient, glow, blur, tekstur grain, dan tipografi display tebal.
-- Logo utama: aset PNG `public/Logo WebCipta Agensi Digital.png`; digunakan di navbar utama dan footer. Logo dibuat besar dan mempertahankan rasio gambar.
+- Logo utama: aset PNG `public/Logo WebCipta Agensi Digital.png`; digunakan secara konsisten pada navbar utama, footer, portfolio, halaman layanan, halaman lokasi, dan blog melalui komponen `BrandLogo`. Logo mempertahankan rasio gambar.
 - Aset ikon/brand metadata menggunakan PNG logo; Open Graph menggunakan `og-image.jpg`.
 - Tipografi menggunakan Geist dan Geist Mono dari `next/font`.
 - Desain responsif memakai breakpoint mobile, tablet, dan desktop; menu navigasi mobile berupa overlay.
@@ -415,7 +415,7 @@ Daftar ini merekam ketidaksesuaian yang ditemukan saat menyusun PRD, bukan menya
 5. **Newsletter belum terhubung:** submit menampilkan status berhasil lokal tanpa endpoint, integrasi mailing list, atau penyimpanan.
 6. **Klaim operasional/marketing:** jumlah portfolio bergambar dihitung dari data proyek (66 saat ini); angka 50+ klien, 98% kepuasan, durasi, harga awal, jaminan, dan monitoring tetap perlu divalidasi pemilik agar tidak menyesatkan.
 7. **Tanggal konten lama:** beberapa artikel dan copyright menggunakan tahun 2025; perbarui secara editorial dan pastikan URL lama tetap kompatibel.
-8. **Brand belum seragam di seluruh rute:** beberapa halaman blog/portfolio masih memakai wordmark teks dan ikon “W” alih-alih aset logo utama.
+8. **Logo lintas halaman (sudah diperbaiki):** seluruh header rute utama, portfolio, layanan, lokasi, dan blog kini menggunakan aset PNG melalui komponen `BrandLogo`; tampilan responsif tetap perlu diperiksa secara visual pada perangkat target.
 9. **Potensi perbedaan fakta lintas halaman:** harga, teknologi yang disebut, dan cakupan layanan dapat berbeda antar FAQ, halaman layanan, blog, serta schema.
 
 ### Prioritas tindak lanjut yang disarankan
@@ -440,6 +440,7 @@ Daftar ini merekam ketidaksesuaian yang ditemukan saat menyusun PRD, bukan menya
 - Homepage: `app/page.tsx`
 - Global shell, metadata, schema: `app/layout.tsx`
 - Navigasi: `components/navbar.tsx`
+- Logo bersama: `components/brand-logo.tsx`
 - Hero: `components/hero.tsx`
 - Galeri yang saat ini bernama Services: `components/services.tsx`
 - Portfolio homepage dan data: `components/portfolio.tsx`, `lib/portfolio-data.ts`

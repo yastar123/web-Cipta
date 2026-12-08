@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import Image from "next/image"
+import { BrandLogo } from "./brand-logo"
 import { ArrowUpRight, X, Menu } from "lucide-react"
 
 const navLinks = [
@@ -68,14 +68,7 @@ export function Navbar() {
               className="group flex items-center gap-2.5 relative z-10 flex-shrink-0"
               onClick={() => setIsOpen(false)}
             >
-              <Image
-                src="/Logo WebCipta Agensi Digital.png"
-                alt="WebCipta Digital Agency"
-                width={1536}
-                height={864}
-                priority
-                className="h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-              />
+              <BrandLogo className="h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]" />
             </Link>
 
             {/* Desktop nav — centered */}

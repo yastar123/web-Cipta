@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import Image from "next/image"
+import { BrandLogo } from "./brand-logo"
 import { Mail, Phone, MapPin, Send, ArrowUp, Facebook } from "lucide-react"
 import { FadeIn } from "./text-reveal"
 import { useState } from "react"
@@ -51,13 +51,7 @@ export function Footer() {
           {/* Brand */}
           <FadeIn>
             <Link href="/" className="flex items-center gap-2.5 mb-5 group w-fit">
-              <Image
-                src="/Logo WebCipta Agensi Digital.png"
-                alt="WebCipta Digital Agency"
-                width={1536}
-                height={864}
-                className="h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-              />
+              <BrandLogo className="h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]" />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs mb-6">
               <strong className="text-foreground/70">Jasa pembuatan website profesional</strong> di Bandar Lampung &amp; seluruh Indonesia. Website cepat, SEO-friendly, dan memberikan hasil nyata untuk bisnis Anda.

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { BrandLogo } from "@/components/brand-logo";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -69,17 +70,7 @@ export function PortfolioClient() {
             </Link>
             <div className="w-px h-5 bg-border/30" />
             <Link href="/" className="flex items-center gap-2 group">
-              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-primary via-cyan-500 to-emerald-500 shadow-md shadow-primary/20">
-                <span className="text-[10px] font-black text-primary-foreground">
-                  W
-                </span>
-              </div>
-              <span className="text-sm font-black tracking-tight text-foreground">
-                web
-                <span className="bg-gradient-to-r from-primary to-emerald-400 bg-clip-text text-transparent">
-                  Cipta
-                </span>
-              </span>
+              <BrandLogo className="h-20 w-auto object-contain transition-transform group-hover:scale-[1.03]" />
             </Link>
             <div className="ml-auto">
               <Link
